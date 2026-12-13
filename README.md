@@ -28,7 +28,7 @@ Unified desktop and web platform integrating retail analytics, footwear wholesal
 
 <p>
   <a href="https://github.com/seinwinhtutAU/branchwise"><img src="https://img.shields.io/badge/GitHub_Repo-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-  <a href="https://branchwise-demo.com"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
+  <a href="https://branchwise-demo.vercel.app/"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
 </p>
 
 #### CodeFix — Interactive Python Learning Platform
@@ -41,7 +41,7 @@ Story-driven Python debugging platform combining interactive game scenarios with
 
 <p>
   <a href="https://github.com/seinwinhtutAU/codefix_game"><img src="https://img.shields.io/badge/GitHub_Repo-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-  <a href="https://codefix-demo.com"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
+  <a href="https://codefix-game.vercel.app/"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
 </p>
 
 ---
