@@ -1,111 +1,86 @@
 <div align="center">
 
-# Hi, I'm Sein Win Htut 👋
+# Sein Win Htut
 
-### Junior Software Engineer
+**Junior Software Engineer** &nbsp;·&nbsp; Bangkok, Thailand
 
-Building practical applications and exploring backend development.
+Building practical backend systems, APIs, and workflow-driven applications.
 
-**Python · FastAPI · React · PostgreSQL**
+<br>
 
-[LinkedIn](https://www.linkedin.com/in/sein-win-htut-wang/)
-&nbsp; • &nbsp;
-[Email](mailto:niwang1616@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sein--win--htut--wang-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sein-win-htut-wang/)
+&nbsp;&nbsp;
+[![Email](https://img.shields.io/badge/Email-niwang1616%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:niwang1616@gmail.com)
 
 </div>
 
----
+<br>
 
 ## About Me
 
-I'm an Information Technology graduate with software engineering internship
-experience and a passion for building useful software.
+Information Technology graduate with software engineering internship experience and a focus on **backend development, APIs, and real-world business workflows**. I enjoy designing clean data models and reliable services that simplify day-to-day operations across retail, education, and AI-assisted tools.
 
-I've worked on business applications, educational software, and AI-powered
-tools. I'm particularly interested in backend development, APIs, and the
-systems that support real-world business workflows.
-
-- Based in **Bangkok, Thailand**
-- Interested in **junior software engineering opportunities**
-- Currently working on **BranchWise**
+- **Location:** Bangkok, Thailand
+- **Target Role:** Junior Software Engineer
+- **Currently Building:** BranchWise
 
 ---
 
 ## Featured Projects
 
 ### BranchWise
+> **Business Health Monitoring & Decision Support System**
 
-**Business Health Monitoring & Decision Support System**
+A multi-branch platform designed to support wholesale and retail business operations end-to-end.
 
-A multi-branch application designed to support wholesale and retail
-business operations.
+- Covers sales, purchasing, inventory tracking, and business reporting
+- Includes an AI assistant that helps teams interpret operational data
+- Built around modular backend APIs and relational database design
 
-- Supports sales, purchasing, inventory, and business reporting.
-- Includes an AI assistant that helps users understand business information.
-- Involves backend APIs, database design, and business workflows.
+`Python` · `FastAPI` · `React` · `PostgreSQL`
 
-**Focus:** Business Applications · Backend Development · AI
-
-<!-- Add a project link here when it is ready:
-[View Project](YOUR_PROJECT_LINK)
--->
+[**View Project →**](YOUR_PROJECT_LINK)
 
 <br>
 
 ### CodeFix
+> **Learn Python Debugging Through Play**
 
-**Learn Python Debugging Through Play**
+An interactive learning platform that helps students practise Python debugging and understand coding problems through structured hints.
 
-A game-based learning platform that helps students practise Python debugging
-and understand coding problems through hints.
+- Combines hands-on programming practice with game-based progression
+- Associated with research work presented at **IEEE iSTEM-Ed 2026**
 
-- Combines programming practice with interactive learning.
-- Associated with a project presented at IEEE iSTEM-Ed 2026.
+`Python` · `Education` · `Interactive Learning`
 
-**Focus:** Education · Python · Interactive Learning
-
-<!-- Add a project link here when it is ready:
-[View Project](YOUR_PROJECT_LINK)
--->
+[**View Project →**](YOUR_PROJECT_LINK)
 
 ---
 
-## Tech Stack
+## Technical Stack
 
-<table>
-  <tr>
-    <td><strong>Languages</strong></td>
-    <td>Python · Java · TypeScript</td>
-  </tr>
-  <tr>
-    <td><strong>Backend</strong></td>
-    <td>FastAPI · REST APIs</td>
-  </tr>
-  <tr>
-    <td><strong>Frontend</strong></td>
-    <td>React · Next.js</td>
-  </tr>
-  <tr>
-    <td><strong>Database</strong></td>
-    <td>PostgreSQL</td>
-  </tr>
-  <tr>
-    <td><strong>Tools & Systems</strong></td>
-    <td>Git · GitHub · Linux · AWS</td>
-  </tr>
-</table>
+**Backend & Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+**Frontend & Database**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Tools & Systems**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 
 ---
 
 <div align="center">
-
-### Let's connect
-
-I'm interested in opportunities to learn, collaborate,
-and build meaningful software.
-
-[LinkedIn](https://www.linkedin.com/in/sein-win-htut-wang/)
-&nbsp; • &nbsp;
-[Email](mailto:niwang1616@gmail.com)
-
+  <sub>Open to collaboration and junior software engineering roles &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/sein-win-htut-wang/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:niwang1616@gmail.com">niwang1616@gmail.com</a></sub>
 </div>
