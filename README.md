@@ -1,45 +1,111 @@
-# Hi, I'm Sein Win Htut
+<div align="center">
 
-I'm an Information Technology graduate interested in software engineering,
-backend development, and building applications that solve practical problems.
+# Hi, I'm Sein Win Htut 👋
 
-I have software engineering internship experience and have worked on business
-applications, AI-powered tools, and educational software.
+### Junior Software Engineer
 
-## Technical Skills
+Building practical applications and exploring backend development.
 
-- **Languages:** Python, Java, TypeScript
-- **Backend:** FastAPI, REST APIs
-- **Frontend:** React, Next.js
-- **Database:** PostgreSQL
-- **Tools & Systems:** Git, GitHub, Linux, AWS
+**Python · FastAPI · React · PostgreSQL**
+
+[LinkedIn](https://www.linkedin.com/in/sein-win-htut-wang/)
+&nbsp; • &nbsp;
+[Email](mailto:niwang1616@gmail.com)
+
+</div>
+
+---
+
+## About Me
+
+I'm an Information Technology graduate with software engineering internship
+experience and a passion for building useful software.
+
+I've worked on business applications, educational software, and AI-powered
+tools. I'm particularly interested in backend development, APIs, and the
+systems that support real-world business workflows.
+
+- Based in **Bangkok, Thailand**
+- Interested in **junior software engineering opportunities**
+- Currently working on **BranchWise**
+
+---
 
 ## Featured Projects
 
 ### BranchWise
-A business health monitoring and decision support application for
-multi-branch wholesale and retail operations.
 
-- Features include sales, purchasing, inventory, and reporting.
-- Includes an AI assistant for exploring business information.
+**Business Health Monitoring & Decision Support System**
 
-[View project](REPLACE_WITH_PROJECT_LINK)
+A multi-branch application designed to support wholesale and retail
+business operations.
+
+- Supports sales, purchasing, inventory, and business reporting.
+- Includes an AI assistant that helps users understand business information.
+- Involves backend APIs, database design, and business workflows.
+
+**Focus:** Business Applications · Backend Development · AI
+
+<!-- Add a project link here when it is ready:
+[View Project](YOUR_PROJECT_LINK)
+-->
+
+<br>
 
 ### CodeFix
-A game-based platform that helps students practise Python debugging
-with hints and interactive challenges.
 
-[View project](REPLACE_WITH_PROJECT_LINK)
+**Learn Python Debugging Through Play**
 
-### Thailand Travel Assistant
-An AI chat assistant designed for Thailand travel planning.
+A game-based learning platform that helps students practise Python debugging
+and understand coding problems through hints.
 
-- First Prize, Global AI Agent Innovation Challenge,
-  Belt & Road ASEAN Division.
+- Combines programming practice with interactive learning.
+- Associated with a project presented at IEEE iSTEM-Ed 2026.
 
-[View project](REPLACE_WITH_PROJECT_LINK)
+**Focus:** Education · Python · Interactive Learning
 
-## Connect
+<!-- Add a project link here when it is ready:
+[View Project](YOUR_PROJECT_LINK)
+-->
 
-- [LinkedIn](https://www.linkedin.com/in/sein-win-htut-wang/)
-- Email: niwang1616@gmail.com
+---
+
+## Tech Stack
+
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>Python · Java · TypeScript</td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td>FastAPI · REST APIs</td>
+  </tr>
+  <tr>
+    <td><strong>Frontend</strong></td>
+    <td>React · Next.js</td>
+  </tr>
+  <tr>
+    <td><strong>Database</strong></td>
+    <td>PostgreSQL</td>
+  </tr>
+  <tr>
+    <td><strong>Tools & Systems</strong></td>
+    <td>Git · GitHub · Linux · AWS</td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+### Let's connect
+
+I'm interested in opportunities to learn, collaborate,
+and build meaningful software.
+
+[LinkedIn](https://www.linkedin.com/in/sein-win-htut-wang/)
+&nbsp; • &nbsp;
+[Email](mailto:niwang1616@gmail.com)
+
+</div>
