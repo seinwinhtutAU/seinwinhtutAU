@@ -5,9 +5,9 @@
 **Junior Software Engineer** · Bangkok, Thailand
 
 <p>
-  <a href="https://linkedin.com/in/sein-win-htut-wang"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:niwang1616@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/seinwinhtutAU"><img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/sein-win-htut-wang"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:niwang1616@gmail.com"><img src="https://img.shields.io/badge/Email-D93025?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/seinwinhtutAU"><img src="https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 </div>
@@ -16,7 +16,7 @@
 
 ---
 
-### `01` &nbsp; SELECTED PROJECTS
+### <img src="https://img.shields.io/badge/01-2563EB?style=flat-square" alt="01" /> &nbsp; SELECTED PROJECTS
 
 #### BranchWise — Multi-Branch Business Management Application
 <sub><code>Electron</code> &nbsp;·&nbsp; <code>React</code> &nbsp;·&nbsp; <code>TypeScript</code> &nbsp;·&nbsp; <code>FastAPI</code> &nbsp;·&nbsp; <code>PostgreSQL</code></sub>
@@ -28,7 +28,7 @@ Unified desktop and web platform integrating retail analytics, footwear wholesal
 
 <p>
   <a href="https://github.com/seinwinhtutAU/branchwise"><img src="https://img.shields.io/badge/GitHub_Repo-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-  <a href="https://branchwise-demo.com"><img src="https://img.shields.io/badge/View_Project-52525B?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
+  <a href="https://branchwise-demo.com"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
 </p>
 
 #### CodeFix — Interactive Python Learning Platform
@@ -41,12 +41,12 @@ Story-driven Python debugging platform combining interactive game scenarios with
 
 <p>
   <a href="https://github.com/seinwinhtutAU/codefix"><img src="https://img.shields.io/badge/GitHub_Repo-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
-  <a href="https://codefix-demo.com"><img src="https://img.shields.io/badge/View_Project-52525B?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
+  <a href="https://codefix-demo.com"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
 </p>
 
 ---
 
-### `02` &nbsp; EXPERIENCE & EDUCATION
+### <img src="https://img.shields.io/badge/02-0D9488?style=flat-square" alt="02" /> &nbsp; EXPERIENCE & EDUCATION
 
 - **Software Engineer Intern** — NNPC Consulting &nbsp;<sub>`Jun 2026 – Nov 2026`</sub>  
   Developed AI-powered chatbots and knowledge management workflows integrated with Notion, LINE, and Web platforms, supporting both automated and human-assisted replies.
@@ -57,28 +57,51 @@ Story-driven Python debugging platform combining interactive game scenarios with
 
 ---
 
-### `03` &nbsp; TECHNICAL STACK
+### <img src="https://img.shields.io/badge/03-4F46E5?style=flat-square" alt="03" /> &nbsp; TECHNICAL STACK
 
 <table>
   <tr>
     <td width="190"><strong>Languages</strong></td>
-    <td>Python &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Java &nbsp;·&nbsp; SQL</td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+    </td>
   </tr>
   <tr>
     <td><strong>Frontend & Desktop</strong></td>
-    <td>React &nbsp;·&nbsp; Next.js &nbsp;·&nbsp; Electron &nbsp;·&nbsp; Tailwind CSS &nbsp;·&nbsp; Phaser</td>
+    <td>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Phaser-8E44AD?style=flat-square&logo=html5&logoColor=white" alt="Phaser" />
+    </td>
   </tr>
   <tr>
     <td><strong>Backend & APIs</strong></td>
-    <td>FastAPI &nbsp;·&nbsp; REST APIs</td>
+    <td>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=openapiinitiative&logoColor=white" alt="REST APIs" />
+    </td>
   </tr>
   <tr>
     <td><strong>Databases</strong></td>
-    <td>PostgreSQL &nbsp;·&nbsp; MongoDB &nbsp;·&nbsp; MySQL</td>
+    <td>
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
   </tr>
   <tr>
     <td><strong>Cloud & DevOps</strong></td>
-    <td>Git &nbsp;·&nbsp; Docker &nbsp;·&nbsp; Linux &nbsp;·&nbsp; AWS</td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+    </td>
   </tr>
 </table>
 
