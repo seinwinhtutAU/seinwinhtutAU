@@ -40,7 +40,7 @@ Story-driven Python debugging platform combining interactive game scenarios with
 - Co-authored associated academic work presented at IEEE ISTEM-Ed 2026.
 
 <p>
-  <a href="https://github.com/seinwinhtutAU/codefix"><img src="https://img.shields.io/badge/GitHub_Repo-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
+  <a href="https://github.com/seinwinhtutAU/codefix_game"><img src="https://img.shields.io/badge/GitHub_Repo-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub Repo" /></a>
   <a href="https://codefix-demo.com"><img src="https://img.shields.io/badge/View_Project-2563EB?style=flat-square&logo=googlechrome&logoColor=white" alt="View Project" /></a>
 </p>
 
