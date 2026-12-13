@@ -5,7 +5,6 @@
 **Junior Software Engineer** · Bangkok, Thailand
 
 <p>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-18181B?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/sein-win-htut-wang"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:niwang1616@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=flat-square&logo=protonmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/seinwinhtutAU"><img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
